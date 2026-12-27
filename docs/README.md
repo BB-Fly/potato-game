@@ -9,6 +9,7 @@
 | 一局怎么玩，章节如何推进 | [玩法总览](gameplay-design/gameplay-overview.md) |
 | 学派池、装备槽、技能和商店如何配合 | [系统设计](gameplay-design/systems.md) |
 | 感染、病变、复生如何形成不同构筑 | [感染学派](gameplay-design/schools/infection.md) · [构筑示例](gameplay-design/schools/infection.md#构筑示例) · [试玩计划](gameplay-design/schools/infection.md#试玩与待定问题) |
+| 治疗、尖刺、果实和植物如何配合，战斗收益如何带进商店 | [炼药学派](gameplay-design/schools/apothecary.md) · [构筑示例](gameplay-design/schools/apothecary.md#构筑示例) · [试玩计划](gameplay-design/schools/apothecary.md#试玩与待定问题) |
 | 哪些规则还需决定 | [玩法待定问题](gameplay-design/open-questions.md) |
 | 策划来源和用词约定 | [玩法目录](gameplay-design/README.md) |
 
