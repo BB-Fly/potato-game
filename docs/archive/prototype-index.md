@@ -15,9 +15,9 @@
 6. [资源、美术与导入](development/assets-and-art.md)
 7. [模块拆分路线](development/module-splitting.md)
 8. [调试、验证与 Git 规范](development/debugging-and-git.md)
-9. [Brotato 数值参考总结](balance-reference/README.md)
-10. [Puritato 数值设计](balance-design/README.md)
-11. [数值计算定义](balance-design/stat-calculation-reference.md)
+9. [Brotato 数值参考总结](../balance-reference/README.md)
+10. [Puritato 数值设计](../balance-design/README.md)
+11. [数值计算定义](../balance-design/stat-calculation-reference.md)
 
 读完前 8 项，基本就能接手当前可运行版本。需要理解长期系统设计时，再阅读 `architecture/` 和 `gameplay-design/`；需要扩展内容或调整战斗曲线时，再阅读 `balance-reference/` 和 `balance-design/`。
 
