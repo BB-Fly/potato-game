@@ -14,6 +14,7 @@ https://my.feishu.cn/wiki/ZcrZwvEffi0HEXkAkuRchFHGn2b
 - [系统设计](systems.md)：流派池、战斗、角色、武器、魔法、道具、怪物与经济规则。
 - [感染学派详细策划](schools/infection.md) 涵盖六种玩法方向、状态传播、僵尸复生与召唤、装备候选、构筑示例和试玩用例。
 - [炼药学派详细策划](schools/apothecary.md) 介绍百花谷的医术、园艺与炼金秘方，讨论六种玩法、跨学派联动和试玩用例。
+- [大气学派详细策划](schools/atmosphere.md) 介绍天气与地面、御风、击退、元素反应、法术、献祭和诅咒，收录深海交易、跨学派联动与试玩用例。
 - [待澄清问题](open-questions.md)：当前源文档中不完整、冲突或需要后续决策的内容。
 - `@balance-design/stat-calculation-reference.md`：速度、恢复、伤害、防御、冷却、稀有度等数值计算定义。
 - `@balance-design/entities/README.md`：现有角色、武器、法术、道具、怪物、Boss、Buff 的独立数值档案。
