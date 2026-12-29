@@ -11,6 +11,7 @@
 3. [感染学派详细策划](docs/gameplay-design/schools/infection.md) 展开六种玩法、僵尸复生、跨学派联动和待验证的构筑。
 4. [炼药学派详细策划](docs/gameplay-design/schools/apothecary.md) 展开治疗与转化、接触尖刺、果实采集、植物培育和战斗间的经济选择。
 5. [大气学派详细策划](docs/gameplay-design/schools/atmosphere.md) 介绍天气、御风、击退、元素反应和海妖与古神的交易。
-6. [数值设计](docs/balance-design/README.md) 汇总成长曲线、状态规则与单项档案。
+6. [战斗学派详细策划](docs/gameplay-design/schools/combat.md) 介绍瘀伤、削韧、流血、击退和复仇，以及主动自伤与狂战的取舍。
+7. [数值设计](docs/balance-design/README.md) 汇总成长曲线、状态规则与单项档案。
 
 [完整文档索引](docs/README.md) · [待定问题](docs/gameplay-design/open-questions.md) · [旧原型档案](docs/archive/README.md)

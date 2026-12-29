@@ -37,6 +37,8 @@
 
 瘀伤只影响武器伤害，不影响法术伤害、持续伤害、护盾或治疗。
 
+> [战斗学派的瘀伤试验](../../../gameplay-design/schools/combat.md#瘀伤)拟让不同攻击拥有独立的响应倍率，并允许流血在每次移动结算时读取瘀伤。下文保留原型与基础重设计值，扩展规则另行试玩。
+
 ```text
 weapon_damage_taken_flat = current_bruise_stacks * 1
 final_weapon_damage =
